@@ -12796,5 +12796,14 @@
     "visitor_hash": "848d0854ada30d64f41e5e4d05e18eaa3864c077e8286027398bc76928317985",
     "user_agent_hash": "6651c93be752de4f178ac69e1d830032c07fb6e0932d25189e2c2357cefd12da",
     "created_at": 1796014483792
+  },
+  {
+    "id": "4ae60993-e3c5-4802-a798-ab31b2b9d32b",
+    "path": "/",
+    "post_id": null,
+    "category": "home",
+    "visitor_hash": "dd4bb8aeac0688e03c6ed1d73504fb20002936f66825b299abf2e02f9ae6eab6",
+    "user_agent_hash": "1ccfb9908f431464f96ae60ba2c45a45783d15ccba913a1d21b66184b714f9ef",
+    "created_at": 1796022143982
   }
 ]
