@@ -13633,5 +13633,14 @@
     "visitor_hash": "003377012f7e86f0fbc1184519a5fc35996e5ac17ce8200753288760753da187",
     "user_agent_hash": "63279522febcf5538b72996c16a8660ff177cd5536e86fb9c2a577bf32a65430",
     "created_at": 1796316960619
+  },
+  {
+    "id": "2417bc8a-6ae4-42a5-b583-56d34fe17896",
+    "path": "/post/66abced1-3c65-448e-b2e2-06182620c437",
+    "post_id": "66abced1-3c65-448e-b2e2-06182620c437",
+    "category": "syria",
+    "visitor_hash": "d6205b490b1f196a3a7f88ea5e23a13a33233cea73f0c0e25da6da2fc79d3da6",
+    "user_agent_hash": "9cb36cb49aa0f7b3b2791f82c9a2bbb5eb982aaa0abbc1f6c9d6f142b7eb8698",
+    "created_at": 1796317629721
   }
 ]
