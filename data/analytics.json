@@ -14049,12 +14049,12 @@
     "created_at": 1796397598153
   },
   {
-    "id": "f61df21b-d92d-41d4-8bba-c6bbb0ce68cf",
+    "id": "b97b9ae5-3292-44ef-98c4-2ce1e489d1b7",
     "path": "/",
     "post_id": null,
     "category": "home",
     "visitor_hash": "b1eb9d0737b342bf1bb5aa4f0092252aa164a677a79546c864232f3a447cd82a",
-    "user_agent_hash": "7bb484267adee64cee0b4a2fe1df6153a35fcc79f5d017f17a5749f2eedc47b9",
-    "created_at": 1796407891262
+    "user_agent_hash": "422bb4a026317eb10d5a4e68a64468583dd3389d1920b095f49c0191bcf923bf",
+    "created_at": 1796407893856
   }
 ]
