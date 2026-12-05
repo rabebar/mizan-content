@@ -14256,12 +14256,12 @@
     "created_at": 1796473334929
   },
   {
-    "id": "cfd7d8de-cdb2-4a18-95cc-a18de9b3ed6a",
-    "path": "/post/7b488eb2-e653-4cde-b6cc-d2bddfc52081",
-    "post_id": "7b488eb2-e653-4cde-b6cc-d2bddfc52081",
-    "category": "middle-east",
+    "id": "aa6395ca-6625-442f-9914-39a25be07fe0",
+    "path": "/",
+    "post_id": null,
+    "category": "home",
     "visitor_hash": "884974e6aafc82734afd63488fccfc29e6825d78885574586cb61419783b6eac",
     "user_agent_hash": "f39722aa731112960f6f8cc1c30c43a8c5b5eb967a34b513619b95e716de9747",
-    "created_at": 1796474595929
+    "created_at": 1796474596749
   }
 ]
