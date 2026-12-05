@@ -14245,5 +14245,14 @@
     "visitor_hash": "dd4bb8aeac0688e03c6ed1d73504fb20002936f66825b299abf2e02f9ae6eab6",
     "user_agent_hash": "1ccfb9908f431464f96ae60ba2c45a45783d15ccba913a1d21b66184b714f9ef",
     "created_at": 1796473301527
+  },
+  {
+    "id": "b00820d6-b359-489d-be38-acc9eeeefb8b",
+    "path": "/post/7b488eb2-e653-4cde-b6cc-d2bddfc52081",
+    "post_id": "7b488eb2-e653-4cde-b6cc-d2bddfc52081",
+    "category": "middle-east",
+    "visitor_hash": "dd4bb8aeac0688e03c6ed1d73504fb20002936f66825b299abf2e02f9ae6eab6",
+    "user_agent_hash": "6b1552313d8371ce54cfc6b61849c52a3cdbc5826eb80411f4309925c58da803",
+    "created_at": 1796473334929
   }
 ]
